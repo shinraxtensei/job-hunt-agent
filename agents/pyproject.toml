@@ -5,7 +5,7 @@ description = "Model work for the job-hunt agent: extraction and scoring (M3), r
 requires-python = "==3.15.*"
 dependencies = [
     "anthropic>=2.4.0,<3",
-    "fonttools<4.69",
+    "fonttools<4.70",
     "fpdf2>=2.8,<2.10",
     "psycopg[binary,pool]>=3.3.8,<4",
     "pydantic>=2.14.2,<3",
@@ -21,7 +21,7 @@ dev = [
     "pypdf>=6.21.4,<8",
     "pyright==1.1.414",
     "pytest==9.2.0",
-    "ruff==0.17.4",
+    "ruff==0.17.6",
     "testcontainers[postgres]==4.15.0",
 ]
 
