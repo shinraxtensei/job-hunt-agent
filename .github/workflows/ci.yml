@@ -38,7 +38,7 @@ jobs:
           fetch-depth: 0 # gitleaks scans the full history
           persist-credentials: false
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           # Caches the module and build caches. Keyed on every *.sum so tool bumps
@@ -56,7 +56,7 @@ jobs:
 
       # Node is pinned exactly here and bumped by hand like the Go tools (ADR-0013);
       # web/.nvmrc and engines name the major line.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26.13.0
           cache: npm
@@ -83,7 +83,7 @@ jobs:
           fi
 
       # uv installs the Python in agents/.python-version itself (ADR-0017).
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           version: 0.13.7
           enable-cache: true
